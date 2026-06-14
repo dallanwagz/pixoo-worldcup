@@ -1,0 +1,9 @@
+{
+  "box1_ip": "192.168.1.50",
+  "box2_ip": "192.168.1.51",
+  "size": 16,
+  "brightness": 75,
+  "timezone": "America/Denver",
+  "chant": true,
+  "_comment": "box1 shows the FIRST team of each match, box2 the SECOND. Find your Pixoo IPs with `python pixoo.py discover` (or check the Divoom app / your router). size=16 for Pixoo 16 (use 32 or 64 for bigger Pixoos). brightness 0-100. timezone is an IANA name (e.g. America/New_York, Europe/London); null = use this machine's local time. chant=false to skip the VAI/BRASIL bit and just spin the ball when idle."
+}
